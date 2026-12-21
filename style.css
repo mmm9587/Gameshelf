@@ -1,0 +1,240 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #100D16;
+    color: #F4F0FA;
+    font-family: Tahoma, Arial, sans-serif;
+    line-height: 1.8;
+}
+
+header {
+    width: 85%;
+    margin: auto;
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #30283B;
+}
+
+.logo {
+    color: #F4F0FA;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #A987E8;
+}
+
+nav a {
+    color: #BDB5C9;
+    text-decoration: none;
+    margin-right: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #C6A8FF;
+}
+
+main {
+    width: 85%;
+    margin: auto;
+}
+
+.intro {
+    min-height: 390px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 55px 0;
+}
+
+.intro-text {
+    max-width: 540px;
+}
+
+.small-title {
+    color: #B99AEF;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #BDB5C9;
+    max-width: 440px;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #A987E8;
+    color: #171020;
+    padding: 9px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+
+.games-section {
+    padding: 35px 0 65px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 22px;
+}
+
+h2 {
+    font-size: 27px;
+}
+
+.section-number {
+    color: #81778E;
+    font-size: 11px;
+    direction: ltr;
+}
+
+.game-list {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+}
+
+.game-card {
+    flex: 1;
+    background: #1A1422;
+    padding: 10px;
+    border: 1px solid #30283B;
+}
+
+.game-cover {
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.game-cover span {
+    font-size: 43px;
+    font-weight: bold;
+    color: #F4F0FA;
+    direction: ltr;
+}
+
+.cover-one {
+    background: #51405F;
+}
+
+.cover-two {
+    background: #6C465C;
+}
+
+.cover-three {
+    background: #35445B;
+}
+
+.game-info {
+    padding: 2px 5px 8px;
+}
+
+.game-info h3 {
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.game-info p {
+    color: #A99FB5;
+    font-size: 12px;
+}
+
+.about-section {
+    border-top: 1px solid #30283B;
+    padding: 45px 0 55px;
+    max-width: 650px;
+}
+
+.about-section h2 {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.about-section > p:last-child {
+    color: #BDB5C9;
+    font-size: 14px;
+}
+
+footer {
+    border-top: 1px solid #30283B;
+    width: 85%;
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    color: #92889F;
+    font-size: 12px;
+}
+
+@media (max-width: 700px) {
+    header, main, footer {
+        width: 90%;
+    }
+
+    nav a {
+        margin-right: 9px;
+        font-size: 12px;
+    }
+
+    .intro {
+        display: block;
+    }
+
+    .side-note {
+        margin-top: 35px;
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .game-list {
+        flex-direction: column;
+    }
+
+    .game-cover {
+        height: 140px;
+    }
+
+    footer {
+        display: block;
+    }
+}
+.game-cover {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 12px;
+}
